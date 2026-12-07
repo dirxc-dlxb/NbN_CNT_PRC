@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Raw experimental data
+02_data/raw/
+
+# Large simulation data
+*.npz
+*.npy
+
+# Temporary files
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
