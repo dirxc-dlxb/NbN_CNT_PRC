@@ -1,0 +1,3 @@
+code --install-extension ms-python.python && code --install-extension ms-python.vscode-pylance && code --install-extension ms-toolsai.jupyter && code --list-extensions
+conda create -n nbn python=3.12 numpy scipy matplotlib sympy ipykernel -y && conda activate nbn && pip install "python-pptx>=1.0" && python -m ipykernel install --user --name nbn --display-name "Python (nbn)"
+print(3>5)
